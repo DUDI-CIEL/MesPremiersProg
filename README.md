@@ -33,3 +33,4 @@ chaque programme, #12 vérification des saisies.
 Modification faite sur le dépôt distant (GitHub).
 Ligne ajoutée côté local : travail sur le PC.
 Deuxième ligne locale.
+Ligne ajoutée côté distant : synchro GitHub.
