@@ -45,8 +45,7 @@ int main()
         cout << "7. Triangle d'etoiles" << endl;
         cout << "0. Quitter le programme" << endl;
         cout << "---------------------------------------------" << endl;
-        cout << "Votre choix : ";
-        cin >> choix;
+        choix = saisieEntierVerifiee(0, 7, "Votre choix : ");
 
         switch (choix)
         {
