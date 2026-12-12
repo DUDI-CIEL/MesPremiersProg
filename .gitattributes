@@ -1,0 +1,40 @@
+###############################################################################
+# Set default behavior to automatically normalize line endings.
+###############################################################################
+* text=auto
+
+###############################################################################
+# Set the merge driver for project and solution files
+#
+# Merging from the command line will add diff markers to the files if there
+# are conflicts (Merging from VS with the VS diff tools will add diff markers
+# to the files if there are conflicts). Diff markers may cause the following
+# file extensions to fail to load in VS. An alternative would be to use
+# `merge=union` for these files, to allow VS to load the project file and
+# take a union of the changes. However, this may not be correct for all
+# cases. Use with caution.
+###############################################################################
+#*.sln       merge=union
+#*.csproj    merge=union
+#*.vbproj    merge=union
+#*.vcxproj   merge=union
+#*.vcxproj.filters merge=union
+#*.fsproj    merge=union
+#*.dbproj    merge=union
+
+###############################################################################
+# behavior for image files
+#
+# image files are treated as binary by default.
+###############################################################################
+#*.jpg   binary
+#*.png   binary
+#*.gif   binary
+
+###############################################################################
+# diff behavior for common document formats
+#
+# This is an example of diff behavior for PDF files.
+#   diff=astextplain
+###############################################################################
+#*.pdf   diff=astextplain
