@@ -23,6 +23,7 @@
 //       FIN SELON
 //     JUSQU'A choix = 0
 //   FIN
+#include "FonctionsProg.h"
 #include <iostream>
 
 using namespace std;
@@ -50,25 +51,25 @@ int main()
         switch (choix)
         {
         case 1:
-            cout << "Programme : Estimation du cout d'un abonnement telephonique" << endl;
+            estimerAbonnement();
             break;
         case 2:
-            cout << "Programme : Calcul de caisse" << endl;
+            calculerCaisse();
             break;
         case 3:
-            cout << "Programme : Affichage d'un caractere et de son code ASCII" << endl;
+            afficherAsciiCaractere();
             break;
         case 4:
-            cout << "Programme : Table des codes ASCII" << endl;
+            afficherTableAscii();
             break;
         case 5:
-            cout << "Programme : Taille des variables" << endl;
+            afficherTailleVariables();
             break;
         case 6:
-            cout << "Programme : Jeu de devinette" << endl;
+            jouerDevinette();
             break;
         case 7:
-            cout << "Programme : Triangle d'etoiles" << endl;
+            afficherTriangleEtoiles();
             break;
         case 0:
             cout << "\nFermeture du programme. Au revoir !" << endl;
