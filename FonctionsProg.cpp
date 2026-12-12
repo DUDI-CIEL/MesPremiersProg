@@ -81,7 +81,12 @@ void calculerCaisse()
 // 3. Affichage d'un caractere et de son code ASCII
 void afficherAsciiCaractere()
 {
-    cout << "Programme : Affichage d'un caractere et de son code ASCII (a implementer)" << endl;
+    char caractereSaisi;
+    cout << "\nEntrez un caractere : ";
+    cin >> caractereSaisi;
+    cout << "Caractere : " << caractereSaisi << endl;
+    cout << "Code ASCII (Decimal)     : " << dec << (int)caractereSaisi << endl;
+    cout << "Code ASCII (Hexadecimal) : " << hex << (int)caractereSaisi << dec << endl;
 }
 
 // 4. Table des codes ASCII
