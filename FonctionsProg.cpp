@@ -92,7 +92,16 @@ void afficherAsciiCaractere()
 // 4. Table des codes ASCII
 void afficherTableAscii()
 {
-    cout << "Programme : Table des codes ASCII (a implementer)" << endl;
+    cout << "\n=== TABLE DES CODES ASCII (32 a 127) ===" << endl;
+    cout << "Dec\tHex\tChar" << endl;
+    cout << "--------------------" << endl;
+    for (int i = 32; i <= 127; i++) {
+        cout << dec << i << "\t" << hex << i << "\t" << dec;
+        if (i == 32) cout << "[Espace]";
+        else if (i == 127) cout << "[DEL]";
+        else cout << (char)i;
+        cout << endl;
+    }
 }
 
 // 5. Taille des variables
