@@ -107,7 +107,14 @@ void afficherTableAscii()
 // 5. Taille des variables
 void afficherTailleVariables()
 {
-    cout << "Programme : Taille des variables (a implementer)" << endl;
+    cout << "\n=== TAILLE DES VARIABLES SUR CETTE MACHINE ===" << endl;
+    cout << "Taille d'un char   : " << sizeof(char) << " octet(s)" << endl;
+    cout << "Taille d'un bool   : " << sizeof(bool) << " octet(s)" << endl;
+    cout << "Taille d'un short  : " << sizeof(short) << " octet(s)" << endl;
+    cout << "Taille d'un int    : " << sizeof(int) << " octet(s)" << endl;
+    cout << "Taille d'un long   : " << sizeof(long) << " octet(s)" << endl;
+    cout << "Taille d'un float  : " << sizeof(float) << " octet(s)" << endl;
+    cout << "Taille d'un double : " << sizeof(double) << " octet(s)" << endl;
 }
 
 // 6. Jeu de devinette
