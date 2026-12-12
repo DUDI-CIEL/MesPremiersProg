@@ -29,3 +29,5 @@ TP Git niveau 1, section 6 — Amaury Dudillieu Tison, BTS CIEL 1ère année.
 Un commit par étape du sujet : #1 création de la solution, #2 pseudocode,
 #3 menu, #4 en-tête et définitions vides, #5 à #11 implémentation de
 chaque programme, #12 vérification des saisies.
+
+Modification faite sur le dépôt distant (GitHub).
