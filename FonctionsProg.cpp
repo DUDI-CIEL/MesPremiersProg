@@ -151,5 +151,13 @@ void jouerDevinette()
 // 7. Triangle d'etoiles
 void afficherTriangleEtoiles()
 {
-    cout << "Programme : Triangle d'etoiles (a implementer)" << endl;
+    int tailleTriangle = 0;
+    cout << "\nTaille du triangle : ";
+    cin >> tailleTriangle;
+    for (int i = 1; i <= tailleTriangle; i++) {
+        for (int j = 1; j <= i; j++) {
+            cout << "*";
+        }
+        cout << endl;
+    }
 }
