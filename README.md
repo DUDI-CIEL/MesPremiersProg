@@ -31,4 +31,4 @@ Un commit par étape du sujet : #1 création de la solution, #2 pseudocode,
 chaque programme, #12 vérification des saisies.
 
 Modification faite sur le dépôt distant (GitHub).
-Ligne ajoutée côté distant : synchro GitHub.
+Ligne ajoutée côté local : travail sur le PC.
