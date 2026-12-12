@@ -120,7 +120,32 @@ void afficherTailleVariables()
 // 6. Jeu de devinette
 void jouerDevinette()
 {
-    cout << "Programme : Jeu de devinette (a implementer)" << endl;
+    srand((unsigned int)time(0));
+    int valeurMax = 100;
+    int tentative = 0;
+    int compteurCoups = 0;
+
+    cout << "\n=== JEU DE DEVINETTE ===" << endl;
+    cout << "Choisissez la valeur maximale pour la difficulte (ex: 10, 100, 1000) : ";
+    cin >> valeurMax;
+
+    int nombreMystere = rand() % (valeurMax + 1);
+    cout << "C'est parti ! Devinez le nombre entre 0 et " << valeurMax << "." << endl;
+
+    do {
+        cout << "Votre proposition : ";
+        cin >> tentative;
+        compteurCoups++;
+        if (tentative < nombreMystere) {
+            cout << "-> C'est PLUS GRAND !" << endl;
+        }
+        else if (tentative > nombreMystere) {
+            cout << "-> C'est PLUS PETIT !" << endl;
+        }
+        else {
+            cout << "\nBravo ! Vous avez trouve en " << compteurCoups << " coups." << endl;
+        }
+    } while (tentative != nombreMystere);
 }
 
 // 7. Triangle d'etoiles
