@@ -56,7 +56,26 @@ void estimerAbonnement()
 // 2. Calcul de caisse
 void calculerCaisse()
 {
-    cout << "Programme : Calcul de caisse (a implementer)" << endl;
+    int p1c, p2c, p5c, p10c, p20c, p50c, p1e, p2e;
+
+    cout << "\n--- CALCULATEUR DE CAISSE V1.0 ---" << endl;
+    cout << "Nombre de pieces de 1c  : "; cin >> p1c;
+    cout << "Nombre de pieces de 2c  : "; cin >> p2c;
+    cout << "Nombre de pieces de 5c  : "; cin >> p5c;
+    cout << "Nombre de pieces de 10c : "; cin >> p10c;
+    cout << "Nombre de pieces de 20c : "; cin >> p20c;
+    cout << "Nombre de pieces de 50c : "; cin >> p50c;
+    cout << "Nombre de pieces de 1e  : "; cin >> p1e;
+    cout << "Nombre de pieces de 2e  : "; cin >> p2e;
+
+    float total = (p1c * 0.01f) + (p2c * 0.02f) + (p5c * 0.05f) +
+        (p10c * 0.10f) + (p20c * 0.20f) + (p50c * 0.50f) +
+        (p1e * 1.00f) + (p2e * 2.00f);
+
+    cout << endl << "------------------------------------------" << endl;
+    cout << fixed << setprecision(2);
+    cout << "Le montant total de la caisse est : " << total << " e" << endl;
+    cout << "------------------------------------------" << endl;
 }
 
 // 3. Affichage d'un caractere et de son code ASCII
